@@ -45,7 +45,7 @@
     "@types/express-session": "^1.18.1",
     "@types/node": "^24.5.2",
     "@types/nodemailer": "^6.4.17",
-    "@types/sanitize-html": "^2.16.1",
+    "@types/sanitize-html": "^2.16.2",
     "@types/ws": "^8.5.13",
     "tsx": "^4.19.2",
     "typescript": "^5.6.3"
